@@ -1,16 +1,16 @@
 module github.com/chaos-mesh/go-sqlsmith
 
-go 1.23.8
+go 1.25
 
 require (
-	github.com/BurntSushi/toml v1.5.0
+	github.com/BurntSushi/toml v1.6.0
 	github.com/go-sql-driver/mysql v1.7.1
 	github.com/google/uuid v1.6.0
 	github.com/ngaut/log v0.0.0-20180314031856-b8e36e7ba5ac
-	github.com/pingcap/errors v0.11.5-0.20240318064555-6bd07397691f
+	github.com/pingcap/errors v0.11.5-0.20261219015703-a2aaf39d75cb
 	github.com/pingcap/tidb v1.1.0-beta.0.20250415053443-ea52376d91c8
 	github.com/pingcap/tidb/pkg/parser v0.0.0-20250415053443-ea52376d91c8
-	github.com/stretchr/testify v1.10.0
+	github.com/stretchr/testify v1.11.1
 )
 
 require (
