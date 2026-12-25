@@ -3,7 +3,7 @@ module github.com/chaos-mesh/go-sqlsmith
 go 1.23.8
 
 require (
-	github.com/BurntSushi/toml v1.5.0
+	github.com/BurntSushi/toml v1.6.0
 	github.com/go-sql-driver/mysql v1.7.1
 	github.com/google/uuid v1.6.0
 	github.com/ngaut/log v0.0.0-20180314031856-b8e36e7ba5ac
