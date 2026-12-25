@@ -1,15 +1,15 @@
 module github.com/chaos-mesh/go-sqlsmith
 
-go 1.23.8
+go 1.27.3
 
 require (
 	github.com/BurntSushi/toml v1.5.0
 	github.com/go-sql-driver/mysql v1.7.1
 	github.com/google/uuid v1.6.0
 	github.com/ngaut/log v0.0.0-20180314031856-b8e36e7ba5ac
-	github.com/pingcap/errors v0.11.5-0.20240318064555-6bd07397691f
+	github.com/pingcap/errors v0.11.5-0.20250523034308-74f78ae071ee
 	github.com/pingcap/tidb v1.1.0-beta.0.20250415053443-ea52376d91c8
-	github.com/pingcap/tidb/pkg/parser v0.0.0-20250415053443-ea52376d91c8
+	github.com/pingcap/tidb/pkg/parser v0.0.0-20261225121023-accfa46567a0
 	github.com/stretchr/testify v1.10.0
 )
 
@@ -65,9 +65,9 @@ require (
 	go.uber.org/zap v1.27.0 // indirect
 	golang.org/x/exp v0.0.0-20240909161429-701f63a606c0 // indirect
 	golang.org/x/net v0.39.0 // indirect
-	golang.org/x/sync v0.13.0 // indirect
+	golang.org/x/sync v0.24.0 // indirect
 	golang.org/x/sys v0.32.0 // indirect
-	golang.org/x/text v0.24.0 // indirect
+	golang.org/x/text v0.43.0 // indirect
 	google.golang.org/genproto/googleapis/api v0.0.0-20240318140521-94a12d6c2237 // indirect
 	google.golang.org/genproto/googleapis/rpc v0.0.0-20240515191416-fc5f0ca64291 // indirect
 	google.golang.org/grpc v1.63.2 // indirect
