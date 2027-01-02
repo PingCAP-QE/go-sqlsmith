@@ -12,7 +12,7 @@ permissions:
 jobs:
   integration-test:
     name: go-sqlsmith (MySQL ${{ matrix.mysql }})
-    runs-on: ubuntu-24.04
+    runs-on: ubuntu-26.04
     strategy:
       matrix:
         mysql: ['5.7', '8.4']
